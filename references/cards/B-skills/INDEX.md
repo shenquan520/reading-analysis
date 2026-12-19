@@ -45,7 +45,7 @@
 | 039 | 标题题核心元素法（Title Core-Element Check） | 正确标题必须**同时包含全文最核心的 2-4 个元素**，缺一个就大概率错。 | `039-title-core-element-check.md` |
 | 040 | 速战速决五问法（D 篇宏观速判） | **拿到 D 篇，先用 30 秒回答 5 个问题，再带着答案进文章。** | `040-five-question-macro-scan.md` |
 | 041 | 新闻导语法（News Lead Reading） | **新闻报道的导语里已经写好 80% 的答案。** | `041-news-lead-method.md` |
-| 042 | 研究结论优先法（Research-Conclusion-First Reading） | **研究类说明文中，先抓研究结论，再用结论指导所有题目。** | `042-research-conclusion-first.md` |
+| 042 | 研究结论优先法（Research-Conclusion-First Reading） | 研究类说明文先抓研究结论，用结论指导定位，逐题核实证据。 | `042-research-conclusion-first.md` |
 | 043 | 类比题「X like Y」= 属性抽象（Analogy Attribute Abstraction） | 阅读中的类比句 `X like Y / X is similar to Y / Think of Y` 不是问 "X 在做什么"，而是问 **"X 和 Y 共享什么抽象属性"**（如 aging, growth, dec… | `043-analogy-attribute-abstraction.md` |
 | 044 | 景物=心境判读（Setting as Mood Test） | 记叙文中**景物描写（颜色、天气、光线、声音）= 作者情感投射**，不是客观景色。判定时：① 该景物是负向（gray/dark/cold/quiet）→ 作者负态度；② 该景物是正向（blue sky/warm/brig… | `044-setting-as-mood.md` |
 | 045 | 象征性线索识别（Symbolic Repetition Trace / Leitmotif Test） | 记叙文中**反复出现的核心词 = 主旨象征线索**，正确项 = 该词在全文中累积的**主题词同义替换**。识别法：① 找文中出现 ≥ 3 次的关键词；② 看它在每次出现的语义是否变化；③ 末段出现的该词=该线索的"主题回… | `045-symbolic-repetition-trace.md` |
@@ -54,14 +54,14 @@
 | 048 | 主题句与段落主旨 | 主题句 = 一段话的中心句，把各段中心句串起来 ≈ 全篇主旨；没有中心句的段落（叙事/对话），用**概括法**自己压一句——保主舍次、提取上位概念（见 B021）。 | `048-topic-sentence.md` |
 | 049 | 省略（Ellipsis）：零替代 | 省略 = 用零项目代替某一项目（"零替代"），与替代本质同一、机制不同——识别省略是找回被"吃掉"信息的关键。 | `049-ellipsis.md` |
 | 050 | 举例论证评估五问（规则 7-11） | 作者举例撑论点时，用五问检验例子够不够格——够多吗？有代表性吗？成功率多少？数字有基准吗？有反例吗？ | `050-example-argument-checklist.md` |
-| 051 | 因果论证四解释（Correlation ≠ Causation） | 「研究表明 A 与 B 相关」推不出「A 导致 B」——关联只有四种解释：巧合、方向反转、第三变量、多因复杂，干扰项就从这四个里出。 | `051-correlation-causation.md` |
+| 051 | 因果论证四解释（Correlation ≠ Causation） | 相关不能直接推出因果，先查四类替代解释：巧合、方向反转、第三变量、多因复杂。遇到对照实验，再辨明排除了什么、还有什么待证。 | `051-correlation-causation.md` |
 | 052 | 推理题演绎边界（Inference = Don't Exceed the Premises） | 演绎的结论不超出前提，非演绎的结论超出前提只保概率——推理题选「原文装得下」的，排除「比原文说得满」的。 | `052-inference-deduction-boundary.md` |
 | 053 | 让步-反驳段标准形状（Concession-Rebuttal Shape） | 作者摆反方观点时，先花篇幅呈现对方的理由，再分两层驳——釜底抽薪（危险不来自那）+ 反向比较（不这么做更糟）；摆理由的篇幅 = 作者思考深度。 | `053-concession-rebuttal-shape.md` |
 | 054 | 论证谬误速查（Fallacy Recognition · 干扰项原型库） | 谬误 = 违背正确论证规则的误导性论证——阅读题的错误选项大多是某条谬误的化身，认识谬误 = 认识干扰项。 | `054-fallacy-recognition.md` |
 | 055 | 动作链时间定位法（Action-Chain Time Positioning） | 题干问“某个时间点前后做了什么”→ 先找原文里的**对应动作锚点**，再沿动作链前后推；同时核对**主体**是否一致。 | `055-action-chain-time-positioning.md` |
 | 056 | 数据支持段落定位法（Data-Supporting Paragraph Positioning） | 题干问"哪段数据支持 X"→ 不要逐段精读，直接**扫各段的数据密度**，找含具体数字/百分比/对比的段落，再匹配它是否对应 X。 | `056-data-paragraph-positioning.md` |
 | 057 | 选择复句与目的复句的概括 | 两种常被漏掉的复句关系概括规则——**选择复句看"已定/未定"（已定按取舍舍、未定全留）；目的复句默认前主后次，但"也有强调目的的，具体分析"**。 | `057-choice-purpose.md` |
-| 058 | 议论文六规则（《论证是一门学问》第八章） | 韦斯顿的议论文六规则 = 英语议论文的标准骨架——**开门见山 → 明确主张 → 路线图 → 驳反对意见 → 求反馈 → 谦虚**；读 D 篇议论文先找"路线图"，全篇骨架立现。 | `058-argumentative-six-rules.md` |
+| 058 | 议论文六规则（《论证是一门学问》第八章） | 议论文六规则：开门见山 → 明确主张 → 路线图 → 驳反对意见 → 求反馈 → 谦虚。先抓论证骨架，再逐题核实证据。 | `058-argumentative-six-rules.md` |
 | 059 | 定义三规则（《论证是一门学问》附录二 · 词义题元方法） | 词义/句意题的底层方法——**词义不明先明确（定义要具体且前后一致）、争议词义从明显例子着手（种属+种差）、定义不能代替论证**。 | `059-definition-three-rules.md` |
 | 060 | 详论五规则（《论证是一门学问》第七章 · 论证的构建过程） | 好论证是"做"出来的不是"写"出来的——**研究话题 → 整理为提纲 → 论证每个前提 → 考虑反对意见 → 考虑替代方案**；阅读时识别这些痕迹，判断作者论证的完整度。 | `060-elaboration-five-rules.md` |
 | 061 | 说明方法对照表（八法 × 英语形式 × 考法） | 说明文的八种说明方法，每种对应英语里的标志形式和固定考法——**考的从来不是方法名词，而是"作者为什么用这个"（目的）**。 | `061-exposition-methods.md` |

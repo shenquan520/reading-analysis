@@ -1,6 +1,6 @@
 # 因果论证四解释（Correlation ≠ Causation）
 
-> **一句话**：「研究表明 A 与 B 相关」推不出「A 导致 B」——关联只有四种解释：巧合、方向反转、第三变量、多因复杂，干扰项就从这四个里出。
+> **一句话**：相关不能直接推出因果，先查四类替代解释：巧合、方向反转、第三变量、多因复杂。遇到对照实验，再辨明排除了什么、还有什么待证。
 
 ## 一、用法（这是什么）
 因果论证的起点是**关联**（E1 与 E2 有规律联系），形式：「E1 与 E2 相关 → E1 导致 E2」。但关联本身永远有四种可能解释（讲义规则 19）：
@@ -12,7 +12,7 @@
 作者的规范动作（规则 20/21）：给每种解释补全缺失环节 → 选可能性最大的 → 承认复杂性与例外（个别反例不推翻主因）。
 
 ## 二、考点（考试怎么考）
-1. 研究结论题（B042）：问「从研究能推出什么」——正确项 = 稳妥的关联表述；错误项 = 跳到因果。
+1. 研究结论题（B042）：若只报告关联，不能据此断定因果。若作者还做了对照或排除性检验，见下文「对照实验的选项验证」。
 2. 干扰项四原型（对应规则 19）：把关联**说成巧合**（过度弱化）、**A 导致 B**（方向偷换）、**B 导致 A**（方向反转）、**单因归咎**（忽略第三变量）。
 3. 例外细节题：「but some people...」= 规则 21 个别反例，不推翻主因——别选「研究不可信」。
 
@@ -23,14 +23,28 @@
 4. 见「surprisingly / however」找例外与修正（规则 21 信号）。
 5. 结论：选**与作者同等谨慎程度**的选项——作者留余地，选项也必须留余地。
 
+### 对照实验的选项验证
+
+**去掉这个因素，现象还在吗？**
+
+1. 找出作者要检验的解释，圈出 only、alone 等限定词。写下该解释成立时预期看到的结果。
+2. 对照作者改变了什么、实际观察到什么。若单一解释预测现象会消失，去掉该因素后现象仍出现，就能质疑“全靠它”。若同时改变多项条件，别把差异大小归给其中一项。
+3. 对着题干选择证据。问目的，找作者要检验的解释。问结果，报告观察值。问机制或下一步，分清已有证据、作者推测和待验证的问题。
+
+**迁移练习（据原文自拟）**：只靠咀嚼才能使塑料失重吗？虫糊不能咀嚼，涂上虫糊的薄膜仍然失重。按文中推理，单靠咀嚼解释不全。活虫咀嚼也可能有贡献。活虫接触购物袋 12 小时，虫糊涂在薄膜上 14 小时。材料形态和时长都变了，不能直接用约 3% 和 13% 比速度。
+
+**原题对照（2018 北京卷 C 篇第 44 题）**：文中用 apparently 提出酶的作用。DeBruyn 又问，酶来自虫体还是肠道微生物？因此选 find out the source of the enzyme。她觉得分解速度令人兴奋，这句话表达评价，不能推出下一步要提高速度。
+
+**反例**：若只观察到活虫接触塑料后塑料失重，缺少去掉咀嚼后的观察，就不能据此排除单靠咀嚼。
+
 ## 四、英语阅读专属提醒
 - 高频信号词：linked to / associated with / correlated with = 只有关联；lead to / cause / result in / due to = 因果断言——**从前者跳到后者就是越界**。
-- 第三变量的经典埋法：教育、收入、年龄、性格（有志学业、健康意识）——选项里出现「其实是 X 的人才会……」往往是对的克制表述。
-- 「因素」题（contributing factor）比「原因」题（cause）弱一档：主因/因素之一都可以是对的，only cause 必错。
+- 教育、收入、年龄等可能是第三变量。把可能的解释写成研究已证实的事实，仍然越界。
+- contributing factor 表示促成因素，only cause 表示唯一原因。要接受后者，需要原文给出排除其他原因的依据。
 
 ## 五、典型干扰项
-1. 原文：Studies show meditation is linked to calmness. 错误项：Meditation makes people calm（方向偷换）。正确项：Calm people may be more likely to meditate（方向反转的可能）。
-2. 原文：Front-row students get better grades. 错误项：Sitting in front improves grades（忽略第三变量）。正确项：Motivated students tend to sit in front and score higher。
+1. 原文：Studies show meditation is linked to calmness. 可推出两者有关。Meditation makes people calm 加入了因果。反过来说平静的人更爱冥想也需要另外的证据。
+2. 原文：Front-row students get better grades. 观察到的是成绩差异。坐前排提高了成绩、学习动机同时影响座位和成绩，都只是候选解释。
 3. 原文：Most smokers who quit report better sleep, though some feel more restless. 错误项：Quitting smoking harms sleep（个别反例推翻主因）。正确项：Quitting is usually followed by better sleep, with exceptions。
 
 ## 六、来源与版本
@@ -38,7 +52,7 @@
 - 呼应：B042 研究结论优先法（上游定位）、B043 类比属性抽象（同属论证方式家族）
 - scope：通用（高考 / CET4 / CET6 研究结论类、细节推断题）
 - 写卡人：螺丝
-- 初版：2026-09-01　最后更新：2026-09-01
+- 初版：2026-09-01　最后更新：2026-12-19
 
 ## ⭐ 弱因果词警示
 - **规则**：原文用弱因果措辞（"contributes to" / "is associated with" 相关/有贡献）≠ 因果必然——被选项/转述升级为 "must lead to / causes"（必然导致）即**误导性语言**，须警惕（73 题段落主题原文：this does not mean that a certain course must lead to a certain result）。
