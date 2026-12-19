@@ -83,17 +83,28 @@
 - **让步（although A, B）**：先承认 A 有一定道理，但 B 才是重点 → A 是次要信息
 - **转折（A, but B）**：A 与 B 对立 → B 是重点
 
-**共同铁律：重心永远在后面。**
+**共同铁律：重心在主句（转折词后 / 让步从句的对侧），不在"后面"这个词上。**
 
 | 句式 | 作者真正立场 |
 |---|---|
 | Although A, B | B |
+| **A, although B** | **A** ← 主句在前，后面那半是让步 |
 | A, but B | B |
 | It is true that A, but B | B |
 | While A, B（while 表让步时） | B |
 
-**作者态度题的答案，几乎 100% 在转折/让步之后。**
-看到 but / however / yet / although，立刻画线 —— 后面就是答案区。
+**看到 but / however / yet / although 立刻画线，但别把"画线后面"当成答案区：**
+
+| 标记 | 立场在哪 |
+|---|---|
+| but / however / yet | 转折词**后面** |
+| although / though（从句在前）| 主句在**后面** |
+| although / though（从句在后）| 主句在**前面** —— 画线后面是让步，不是立场 |
+
+反例：`The policy remains ineffective, although it has gained widespread support.`
+→ 作者的评价是「仍然无效」，在 although **前面**；后面那半句是承认对方。
+
+**判据：找主句，不找 although 的位置。**
 
 ---
 
