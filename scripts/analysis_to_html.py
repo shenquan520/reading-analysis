@@ -636,7 +636,7 @@ def build(data: dict) -> str:
                                        f'<label class="tablabel la" for="{uid}a">🎯 本题运用</label>'
                                        f'<input class="tabr cb" type="radio" name="{uid}" id="{uid}b">'
                                        f'<label class="tablabel lb" for="{uid}b">📖 知识原理</label>'
-                                       f'<div class="pane pane-a">{_inline(use)}</div>'
+                                       f'<div class="pane pane-a">{_inline(use).replace(chr(10), "<br>")}</div>'
                                        f'<div class="pane pane-b">{body}</div>'
                                        f'</div></details>')
                         else:
